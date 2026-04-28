@@ -1,0 +1,5 @@
+{
+  "name": "Maps Scraper AI",
+  "description": "Extract business details (Name, Phone, Website) from Google Maps using AI.",
+  "requestFramePermissions": ["geolocation"]
+}
